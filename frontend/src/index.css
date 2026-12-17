@@ -1,0 +1,93 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@import "@fontsource-variable/noto-sans";
+@import "@fontsource-variable/playfair-display";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: #f7faf9;
+  --foreground: #19332f;
+
+  --card: #ffffff;
+  --card-foreground: #19332f;
+
+  --popover: #ffffff;
+  --popover-foreground: #19332f;
+
+  --primary: #2f7d72;
+  --primary-foreground: #ffffff;
+
+  --secondary: #e8f2ef;
+  --secondary-foreground: #245c54;
+
+  --muted: #eef5f3;
+  --muted-foreground: #647773;
+
+  --accent: #dcefeb;
+  --accent-foreground: #245c54;
+
+  --destructive: #c95757;
+  --destructive-foreground: #ffffff;
+
+  --border: #dce8e5;
+  --input: #dce8e5;
+  --ring: #78a9a0;
+
+  --radius: 0.9rem;
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  background: var(--background);
+  color: var(--foreground);
+
+  font-family:
+    "Noto Sans Variable",
+    "Noto Sans",
+    system-ui,
+    sans-serif;
+
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family:
+    "Noto Sans Variable",
+    "Noto Sans",
+    system-ui,
+    sans-serif;
+}
+
+::selection {
+  background: #cfe5e0;
+  color: #19332f;
+}
