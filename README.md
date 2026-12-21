@@ -61,7 +61,7 @@ RecallAI/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/souravtiwari005/RecallAI.git
+git clone https://github.com/aayankhan0308/RecallAI.git
 cd RecallAI
 ```
 
